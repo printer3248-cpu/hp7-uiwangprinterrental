@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://uiwangprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:627d1f76cb8b4fe043e55d543c204ba2cc8e9e29b7e4507fcbd694b2a8a9d99c:dh67FadfobRs5bb1vxGG+A==
